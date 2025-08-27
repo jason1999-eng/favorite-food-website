@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jason's Favorite Foods</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe259, #ffa751);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+    header {
+      background-color: #ff5722;
+      color: white;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    nav {
+      background-color: #333;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 30px;
+    }
+    .food-card {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 600px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+    .food-card img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 20px;
+      font-size: 16px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Jason's Favorite Foods</h1>
+    <p>A tasty list of the meals I can’t live without!</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#pizza">Pizza</a>
+    <a href="#burger">Burgers</a>
+    <a href="#icecream">Ice Cream</a>
+  </nav>
+
+  <!-- Sections -->
+  <section id="pizza">
+    <div class="food-card">
+      <h2>🍕 Pizza</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg" alt="Pizza">
+      <p>Pizza is one of my all-time favorites! I love it with cheese, pepperoni, and lots of toppings. 
+      Whether it’s thin crust or deep dish, pizza never disappoints.</p>
+    </div>
+  </section>
+
+  <section id="burger">
+    <div class="food-card">
+      <h2>🍔 Burgers</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Hamburger_%28black_bg%29.jpg" alt="Burger">
+      <p>A good juicy burger with cheese, lettuce, and tomato is the perfect comfort food. 
+      Add some crispy fries on the side, and I’m in heaven!</p>
+    </div>
+  </section>
+
+  <section id="icecream">
+    <div class="food-card">
+      <h2>🍦 Ice Cream</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Strawberry_ice_cream_cone_%28cropped%29.jpg" alt="Ice Cream">
+      <p>I scream, you scream, we all scream for ice cream! 
+      Vanilla, chocolate, or strawberry — it’s the perfect dessert on a hot day.</p>
+      <button onclick="showMessage()">Click for Fun Fact</button>
+      <p id="message"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Created by Jason D'Rozario | Favorite Foods © 2025</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerHTML = 
+        "🍨 Fun Fact: Did you know the first ice cream recipe was published in 1665?";
+    }
+  </script>
+
+</body>
+</html>
